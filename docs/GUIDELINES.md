@@ -1,4 +1,4 @@
-# Azure Architect Toolkit — Project Guidelines
+# AI 4 Ops Toolkit — Project Guidelines
 
 These guidelines are the constitution for every blueprint, template, and prompt in this repository. All modules must follow these rules so they can seamlessly scale from a **single-instance personal lab** to a **multi-instance enterprise environment**.
 
