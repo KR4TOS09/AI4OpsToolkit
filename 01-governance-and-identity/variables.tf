@@ -1,6 +1,10 @@
 variable "workload" {
   type        = string
-  description = "Short workload identifier (e.g., core-api, shop, training)."
+  description = "Short workload identifier (lowercase alphanumeric and hyphens only, e.g., core-api, shop, training)."
+  validation {
+    condition     = can(regex("^[a-z0-9-]+$", var.workload))
+    error_message = "workload must contain only lowercase letters, numbers, and hyphens."
+  }
 }
 
 variable "environment" {
@@ -19,13 +23,21 @@ variable "location" {
 
 variable "region_short" {
   type        = string
-  description = "Short region code for naming (e.g., ne, uks)."
+  description = "Short lowercase region code for naming (e.g., ne, uks)."
+  validation {
+    condition     = can(regex("^[a-z0-9]{2,6}$", var.region_short))
+    error_message = "region_short must be 2 to 6 lowercase alphanumeric characters."
+  }
 }
 
 variable "instance" {
   type        = string
   default     = "01"
   description = "Two-digit instance number for multi-instance scaling (e.g., 01, 02)."
+  validation {
+    condition     = can(regex("^[0-9]{2}$", var.instance))
+    error_message = "instance must be a two-digit number string (e.g., 01, 02)."
+  }
 }
 
 variable "size" {
