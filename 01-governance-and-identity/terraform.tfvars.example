@@ -1,0 +1,17 @@
+# Example: Small / Single-Instance Dev Lab
+workload     = "training"
+environment  = "dev"
+location     = "North Europe"
+region_short = "ne"
+instance     = "01"
+size         = "small"
+cost_center  = "personal-lab"
+
+# Example: Multi-Instance / Production RBAC assignments
+# rbac_assignments = {
+#   platform-readers = {
+#     role_definition_name = "Reader"
+#     principal_id         = "00000000-0000-0000-0000-000000000000" # Entra Group Object ID
+#     description          = "Read-only access for platform team"
+#   }
+# }
