@@ -1,0 +1,16 @@
+# Terraform / Bicep local state & secrets
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+*.local.bicepparam
+
+# Secrets & environment files
+.env
+*.pem
+*.pfx
+*.key
+
+# OS / Editor
+.DS_Store
+.vscode/
