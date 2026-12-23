@@ -20,4 +20,8 @@ AI4OpsToolkit/
 ├── 04-networking/                 # VNets, Subnets, NSGs, Peering, Private DNS
 ├── 05-monitoring-and-backup/      # Log Analytics, Alerts, Recovery Services Vaults
 ├── ai-prompts/                    # System prompts & checklists for generating/auditing IaC
-└── docs/                          # Project constitution (GUIDELINES.md) & architecture notes
+└── docs/                          # Project constitution (GUIDELINES.md), AZ-104 coverage tracker & notes
+```
+
+## AZ-104 Coverage
+Track what the toolkit currently covers vs. what is still pending against the official Microsoft AZ-104 syllabus in [`docs/AZ-104-COVERAGE.md`](./docs/AZ-104-COVERAGE.md). Update that table whenever a module is added or extended.
