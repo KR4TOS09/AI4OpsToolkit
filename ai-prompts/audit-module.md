@@ -42,6 +42,12 @@ Review the provided module files (`main.tf`, `variables.tf`, `outputs.tf`, `terr
 - `README.md` includes an **AI Prompt Header**, T-shirt size behavior, and local validation command.
 - `outputs.tf` exposes all key IDs and names needed by downstream modules and the Cloud Control Plane.
 
+### 7. Multi-Cloud Readiness & Tracker Sync
+- Respects the 3-phase roadmap (**Phase 1:** Azure, **Phase 2:** AWS, **Phase 3:** Google Cloud).
+- Uses cloud-agnostic core contracts (`workload`, `environment`, `location`, `region_short`, `instance`, `size`, `common_tags`) and clean domain boundaries (`01`–`05`) so equivalent AWS/GCP modules can follow the same shape.
+- Docs, skills, and AI prompt headers note provider-specific assumptions clearly instead of presenting them as universal.
+- The active coverage tracker (e.g., `docs/AZ-104-COVERAGE.md` in Phase 1) is updated to reflect the module's changes.
+
 ---
 
 ## Required Output Format

@@ -78,9 +78,22 @@ Output all **5 files** cleanly with full contents:
    terraform validate
    ```
 
+## 9. Multi-Cloud & 3-Phase Awareness
+Always keep the toolkit's 3-phase roadmap in mind when writing modules, documentation, prompts, or skills:
+- **Phase 1 (Current):** Build and polish the full **Azure** toolkit (grounded in AZ-104).
+- **Phase 2:** Expand the same capability domains (`01`–`05`) to **AWS**.
+- **Phase 3:** Build out the same capability domains (`01`–`05`) for **Google Cloud (GCP)**.
+
+Requirements:
+- Keep shared concepts cloud-agnostic (`workload`, `environment`, `location`, `region_short`, `instance`, `size`, `common_tags`, safe-by-default posture, and 5-file module anatomy).
+- Avoid coupling docs, AI prompt headers, or output descriptions solely to Azure terminology when a cloud-agnostic term works alongside the provider-specific resource name.
+- Isolate provider-specific syntax inside provider-specific modules so Phases 2 and 3 can mirror the same interface cleanly.
+- Update the matching coverage tracker in the same commit (`docs/AZ-104-COVERAGE.md` for Phase 1; AWS/GCP trackers once introduced).
+
 ---
 
 ## Module Specification (Fill in below)
+- **Cloud / Phase:** e.g., Azure (`Phase 1`), AWS (`Phase 2`), or GCP (`Phase 3`)
 - **Target Folder:** e.g., `04-networking`
 - **Resources to Include:** e.g., VNet, subnets, NSGs, optional peering / Private DNS
 - **Downstream Consumers:** e.g., `02-storage`, `03-compute`

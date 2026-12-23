@@ -2,6 +2,8 @@
 
 A living comparison between the official [Microsoft AZ-104 (Azure Administrator) Study Guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104) (**Skills measured as of April 17, 2026**) and what **AI4OpsToolkit** currently covers in reusable Terraform (AzureRM v5.x) modules.
 
+> **Phase 1 Tracker (Azure):** Part of the 3-phase multi-cloud roadmap (Phase 1: Azure → Phase 2: AWS → Phase 3: Google Cloud). Equivalent trackers for AWS and GCP will be added in Phases 2 and 3.
+>
 > **Last updated:** 2026-12-23 (baseline at commit `67e41bb` — `01-governance-and-identity` complete; modules `02`–`05` not yet implemented)
 
 ---
